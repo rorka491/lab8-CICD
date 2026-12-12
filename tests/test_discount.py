@@ -1,4 +1,5 @@
 import pytest
+
 from app.discount import final_price
 
 
