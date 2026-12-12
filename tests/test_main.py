@@ -20,3 +20,9 @@ def test_discount_endpoint() -> None:
 def test_invalid_amount() -> None:
     response = client.get("/discount", params={"amount": 0})
     assert response.status_code == 400
+
+
+def test_content_delivery() -> None:
+    response = client.get("/test-content-delivery")
+    assert response.status_code == 200
+    assert response.json() == {"status": "content delivery test passed"}

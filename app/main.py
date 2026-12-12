@@ -17,3 +17,8 @@ def discount(amount: int) -> dict[str, int]:
     except ValueError as error:
         raise HTTPException(status_code=400, detail=str(error)) from error
     return {"amount": amount, "final_price": price}
+
+
+@app.get("/test-content-delivery")
+def test_content_delivery() -> dict[str, str]:
+    return {"status": "content delivery test passed"}
