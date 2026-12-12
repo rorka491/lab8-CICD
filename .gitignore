@@ -2,3 +2,7 @@
 __pycache__/
 .pytest_cache/
 .ruff_cache/
+.DS_Store
+app/.DS_Store
+tests/.DS_Store
+app/.DS_Store
