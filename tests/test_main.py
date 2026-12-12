@@ -26,3 +26,9 @@ def test_content_delivery() -> None:
     response = client.get("/test-content-delivery")
     assert response.status_code == 200
     assert response.json() == {"status": "content delivery test passed"}
+
+
+def test_openapi_metadata() -> None:
+    response = client.get("/openapi.json")
+    assert response.status_code == 200
+    assert response.json()["info"]["version"] == "1.1.0"

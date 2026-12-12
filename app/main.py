@@ -2,7 +2,11 @@ from fastapi import FastAPI, HTTPException
 
 from app.discount import final_price
 
-app = FastAPI(title="Lab 8")
+app = FastAPI(
+    title="Lab 8",
+    description="API для расчёта итоговой цены заказа в рамках лабораторной работы № 8.",
+    version="1.1.0",
+)
 
 
 @app.get("/")
